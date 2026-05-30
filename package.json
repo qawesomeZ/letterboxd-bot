@@ -1,0 +1,17 @@
+{
+  "name": "letterboxd-discord-bot",
+  "version": "1.0.0",
+  "description": "Discord bot that posts Letterboxd reviews from opted-in members",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "register": "node src/register-commands.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.18.0",
+    "rss-parser": "^3.13.0",
+    "dotenv": "^16.5.0"
+  }
+}
